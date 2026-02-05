@@ -1,0 +1,76 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+:root {
+  --mgw-nav-blue: #0d6efd;
+  --mgw-label-bg: #212529;
+}
+
+body {
+  font-family: var(--bs-body-font-family), sans-serif;
+}
+
+.mgw-navbar {
+  background-color: var(--mgw-nav-blue) !important;
+}
+
+.mgw-brand-main {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: white !important;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.mgw-brand-tagline {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: white !important;
+  background-color: var(--mgw-label-bg);
+  padding: 0.15rem 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 0.15rem;
+}
+
+.mgw-nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  padding: 0.5rem 1rem !important;
+}
+
+.mgw-nav-link:hover,
+.mgw-nav-link.active {
+  color: white !important;
+  text-decoration: underline;
+}
+
+.mgw-hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #212529;
+}
+
+.mgw-hero-tagline {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #212529;
+}
+
+.mgw-welcome {
+  color: #6c757d;
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+.mgw-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #212529;
+}
+
+.mgw-section-desc {
+  color: #6c757d;
+  font-size: 1rem;
+}
