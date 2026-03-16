@@ -74,3 +74,119 @@ body {
   color: #6c757d;
   font-size: 1rem;
 }
+
+/* Styled checkbox (Blog-style filter) */
+.mgw-checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  color: #212529;
+}
+
+.mgw-checkbox-input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.mgw-checkbox-input:checked {
+  border-color: var(--mgw-nav-blue);
+  background-color: var(--mgw-nav-blue);
+}
+
+.mgw-checkbox-label {
+  margin: 0;
+  cursor: pointer;
+}
+
+.mgw-checkbox-input:checked + .mgw-checkbox-label {
+  color: var(--mgw-nav-blue);
+  font-weight: 500;
+}
+
+/* Accordion - design from screenshots */
+.mgw-accordion .accordion-item {
+  background-color: #f5f5f5;
+  border: none;
+  border-bottom: 3px solid #fdc744;
+}
+
+.mgw-accordion .accordion-item:last-child {
+  border-bottom: 3px solid #fdc744;
+}
+
+.mgw-accordion .accordion-button {
+  background-color: #f5f5f5;
+  color: #333;
+  font-weight: 700;
+  text-decoration: underline;
+  box-shadow: none;
+  padding: 1rem 0;
+}
+
+.mgw-accordion .accordion-button::after {
+  display: none;
+}
+
+.mgw-accordion .accordion-button:not(.collapsed) {
+  background-color: #f5f5f5;
+  box-shadow: none;
+}
+
+.mgw-accordion .accordion-button:focus {
+  box-shadow: none;
+  border-color: transparent;
+}
+
+.mgw-accordion-title {
+  flex: 1;
+}
+
+.mgw-accordion-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  min-width: 2rem;
+  border-radius: 50%;
+  background-color: #fdc744;
+  flex-shrink: 0;
+}
+
+.mgw-accordion-chevron {
+  transition: transform 0.2s ease;
+}
+
+.mgw-accordion .accordion-button:not(.collapsed) .mgw-accordion-chevron {
+  transform: rotate(180deg);
+}
+
+.mgw-accordion-body {
+  background-color: #f5f5f5;
+  color: #333;
+  padding-top: 0;
+  padding-bottom: 1.5rem;
+}
+
+.mgw-accordion-body ul {
+  margin-bottom: 1rem;
+  padding-left: 1.25rem;
+}
+
+.mgw-accordion-body li {
+  margin-bottom: 0.5rem;
+}
+
+.mgw-accordion-source {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.mgw-accordion-source a {
+  color: #0d6efd;
+  text-decoration: underline;
+}
