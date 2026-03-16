@@ -1,0 +1,47 @@
+.checkboxInput {
+  position: absolute;
+  opacity: 0;
+}
+
+.checkboxLabel {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkboxInput:checked + .checkboxLabel {
+  color: #2157aa;
+  font-weight: 500;
+}
+
+.checkboxInput:not(:checked) + .checkboxLabel::before {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #333;
+  box-sizing: border-box;
+  content: "";
+  display: flex;
+  height: 28px;
+  justify-content: center;
+  margin-right: 14px;
+  min-width: 28px;
+}
+
+.checkboxInput:checked + .checkboxLabel::before {
+  align-items: center;
+  background: #fff;
+  border: 3px solid #2157aa;
+  box-sizing: border-box;
+  content: "";
+  display: flex;
+  height: 28px;
+  justify-content: center;
+  margin-right: 14px;
+  min-width: 28px;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='12.657'%20viewBox='0%200%2016%2012.657'%3E%3Cpath%20d='M0,7.413,1.9,5.482,5.244,8.837,14.086,0,16,1.9,5.244,12.658Z'%20fill='%232157aa'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 16px 12.657px;
+}
+

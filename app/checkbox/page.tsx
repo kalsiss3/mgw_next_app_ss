@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import styles from "./Checkbox.module.css";
 
 export default function CheckboxPage() {
   const [checked, setChecked] = useState(false);
@@ -19,11 +20,14 @@ export default function CheckboxPage() {
             <input
               id="demoCheckbox"
               type="checkbox"
-              className="mgw-checkbox-input"
+              className={styles.checkboxInput}
               checked={checked}
               onChange={(e) => setChecked(e.target.checked)}
             />
-            <label htmlFor="demoCheckbox" className="mgw-checkbox-label">
+            <label
+              htmlFor="demoCheckbox"
+              className={styles.checkboxLabel}
+            >
               Blog (48)
             </label>
           </div>
