@@ -75,16 +75,6 @@ body {
   font-size: 1rem;
 }
 
-/* Styled checkbox (Blog-style filter) */
-.mgw-checkbox {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  cursor: pointer;
-  font-size: 0.95rem;
-  color: #212529;
-}
-
 .mgw-checkbox-input {
   position: absolute;
   opacity: 0;
@@ -97,11 +87,13 @@ body {
 
 .mgw-checkbox-label {
   margin: 0;
+  display: inline-flex;
+  align-items: center;
   cursor: pointer;
 }
 
 .mgw-checkbox-input:checked + .mgw-checkbox-label {
-  color: var(--mgw-nav-blue);
+  color: #2157aa;
   font-weight: 500;
 }
 

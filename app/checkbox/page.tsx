@@ -15,7 +15,7 @@ export default function CheckboxPage() {
             Bootstrap styling.
           </p>
 
-          <div className="mb-3 mgw-checkbox">
+          <div className="mb-3">
             <input
               id="demoCheckbox"
               type="checkbox"
