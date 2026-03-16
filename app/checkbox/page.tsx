@@ -16,17 +16,17 @@ export default function CheckboxPage() {
             Bootstrap styling.
           </p>
 
-          <div className="mb-3">
+          <div className="mb-3 form-check">
             <input
               id="demoCheckbox"
               type="checkbox"
-              className={styles.checkboxInput}
+              className={`form-check-input ${styles.checkboxInput}`}
               checked={checked}
               onChange={(e) => setChecked(e.target.checked)}
             />
             <label
               htmlFor="demoCheckbox"
-              className={styles.checkboxLabel}
+              className={`form-check-label ${styles.checkboxLabel}`}
             >
               Blog (48)
             </label>
